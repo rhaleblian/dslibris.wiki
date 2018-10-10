@@ -1,1 +1,1 @@
-Welcome to the dslibris wiki!
+http://rhaleblian.wordpress.com
