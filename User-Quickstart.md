@@ -1,4 +1,4 @@
-# Quick Start
+# Quickstart
 
 Copy the contents of the release zip file into the root
 of your storage media.
