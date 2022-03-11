@@ -1,6 +1,8 @@
 # Quickstart
 
-DLDI patch `dslibris.nds` for your specific cartridge, unless your cartridge can auto-patch.
+Extract the contents of the release zip file.
+
+Unless your cartridge can auto-patch, DLDI patch `dslibris.nds` for your specific cartridge.
 
 Copy the contents of the release zip file into the root of your storage media.
 
