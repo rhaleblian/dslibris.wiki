@@ -1,7 +1,8 @@
 # Quickstart
 
-Copy the contents of the release zip file into the root
-of your storage media.
+DLDI patch `dslibris.nds` for your specific cartridge, unless your cartridge can auto-patch.
+
+Copy the contents of the release zip file into the root of your storage media.
 
 ## Adding Books
 
