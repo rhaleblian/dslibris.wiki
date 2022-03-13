@@ -1,10 +1,10 @@
-# Quickstart
+## Installation
 
-Extract the contents of the release zip file.
+1. Extract the contents of the release zip file.
 
-Unless your cartridge can auto-patch, DLDI patch `dslibris.nds` for your specific cartridge.
+2. Unless your cartridge can auto-patch, DLDI patch `dslibris.nds` for your specific cartridge.
 
-Copy the contents of the release zip file into the root of your storage media.
+3. Copy these files and folders into the root of your storage media.
 
 ## Adding Books
 
