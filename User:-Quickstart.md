@@ -4,7 +4,7 @@
 
 2. Unless your cartridge can auto-patch, [DLDI](http://www.chishm.com/DLDI/) patch `dslibris.nds` for your specific cartridge.
 
-3. Copy these files and folders into the root of your storage media.
+3. Copy these files and folders into the root of your cartridge's storage media.
 
 ## Adding Books
 
