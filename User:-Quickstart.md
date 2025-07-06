@@ -26,7 +26,7 @@ Tap on a book entry to open it.
 | LEFT/RIGHT/A/B/L/R | Turn pages.        |
 | UP/DOWN            | Visit bookmarks.   |
 | X                  | Invert colors.     |
-| Y/SELECT           | Bookmark this page.          |
+| SELECT             | Bookmark this page.          |
 | START              | Return to the book browser.  |
 
 Tap on the left and right sides of the touchscreen to move through pages.
