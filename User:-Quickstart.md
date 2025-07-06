@@ -6,7 +6,7 @@
 
 3. Copy these files and folders into the root of your cartridge's storage media.
 
-## Adding Books
+# Adding books
 
 To add books, place EPUB files into the *Book* directory.
 
