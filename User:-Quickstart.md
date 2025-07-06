@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 1. Extract the contents of the release zip file.
 
@@ -10,24 +10,25 @@
 
 To add books, place EPUB files into the *Book* directory.
 
-## Navigation
+# Browsing books
 
 When in the main browser,
 
-* D-Pad: select book
-* START, A: open this book
+* Up/Down: select book
+* START/A/Right: open this book
 
 Tap on a book entry to open it.
 
-When reading,
+# Reading a book
 
-* D-Pad, A, B, L, R: advance or retreat a page
+* Left/Right/A/B/L/R: advance or retreat a page
 * X: invert colors
 * Y: bookmark this page
 * START: return to the book browser
+* SELECT: bookmark this page
 
 Tap on the left and right sides of the touchscreen to move through pages.
 
-## Adding Fonts
+# Adding fonts
 
 To add your own fonts, add TrueType TTF files to the *Font* directory. You can then select them using the *prefs* button in the book browser.
