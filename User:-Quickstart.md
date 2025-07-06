@@ -14,7 +14,7 @@ To add books, place EPUB files into the *Book* directory.
 
 | Button        | Action                  |
 |---------------|-------------------------|
-| UP/DOWN       | Highlight a book.       |
+| UP/DOWN/L/R   | Highlight a book.       |
 | RIGHT/A/START | Open highlighted book.  |
 
 Tap on a book entry to open it.
