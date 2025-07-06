@@ -15,7 +15,7 @@ To add books, place EPUB files into the *Book* directory.
 When in the main browser,
 
 * Up/Down: select book
-* START/A/Right: open this book
+* START/A/Right: open the selected book
 
 Tap on a book entry to open it.
 
