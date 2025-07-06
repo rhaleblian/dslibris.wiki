@@ -12,18 +12,18 @@ To add books, place EPUB files into the *Book* directory.
 
 # Browsing books
 
-* Up/Down: select book
-* START/A/Right: open the selected book
+* Up/Down: Select book
+* START/A/Right: Open the selected book
 
 Tap on a book entry to open it.
 
 # Reading a book
 
-* Left/Right/A/B/L/R: advance or retreat a page
-* X: invert colors
-* Y: bookmark this page
-* START: return to the book browser
-* SELECT: bookmark this page
+* Left/Right/A/B/L/R: Next and previous page
+* X: Invert colors
+* Y/SELECT: Bookmark this page
+* Up/Down: Next and previous bookmark
+* START: Return to the book browser
 
 Tap on the left and right sides of the touchscreen to move through pages.
 
