@@ -12,10 +12,12 @@ To add books, place EPUB files into the *Book* directory.
 
 # Browsing books
 
-* Up/Down: Select book
-* START/A/Right: Open the selected book
+| Button        |     Action             |
+|---------------|------------------------|
+| UP/DOWN       |  Select book           |
+| RIGHT/A/START | Open the selected book |
 
-Tap on a book entry to open it.
+Alternately, tap on a book entry to open it.
 
 # Reading a book
 
