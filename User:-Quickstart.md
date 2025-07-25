@@ -4,7 +4,7 @@
 
 2. If your media cart requires it, [DLDI](http://www.chishm.com/DLDI/) patch `dslibris.nds`.
 
-3. Copy the files and folders into the root of your cartridge's storage media, without reorganization.
+3. Copy `dslibris.nds`, `Font` and `Book` into the root of your cartridge's storage media.
 
 # Adding books
 
