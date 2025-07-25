@@ -1,3 +1,5 @@
+Version: 1.5.2
+
 # Installation
 
 1. Extract the contents of the release zip file.
