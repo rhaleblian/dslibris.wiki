@@ -2,9 +2,9 @@
 
 1. Extract the contents of the release zip file.
 
-2. Unless your cartridge can auto-patch, [DLDI](http://www.chishm.com/DLDI/) patch `dslibris.nds` for your specific cartridge.
+2. If your media cart requires it, [DLDI](http://www.chishm.com/DLDI/) patch `dslibris.nds`.
 
-3. Copy these files and folders into the root of your cartridge's storage media.
+3. Copy the files and folders into the root of your cartridge's storage media, without reorganization.
 
 # Adding books
 
